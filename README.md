@@ -1,6 +1,12 @@
 <div align="center">
 
-# Halo, saya Inandra 👋
+# Inandra Asha Fardhana
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=3178C6&center=true&vCenter=true&width=480&lines=Web+Developer;Laravel+%7C+TypeScript;Enterprise+Web+Applications" alt="Web Developer, Laravel, TypeScript, Enterprise Web Applications" />
+
+</div>
+
+<br>
 
 Saya Web Developer yang ngoding pakai **Laravel**, dan sedikit-sedikit **TypeScript**.
 
@@ -8,37 +14,38 @@ Sehari-hari saya membangun aplikasi web untuk kebutuhan operasional, seperti man
 
 Buat saya, aplikasi yang bagus itu yang bikin pekerjaan orang jadi lebih ringan: rapi, jelas, dan enak dipakai. Di luar web, saya juga tertarik mengulik pengembangan mobile dengan Flutter.
 
-## 🛠️ Tech Stack
+<br>
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <h3>Backend</h3>
-      <img src="https://skillicons.dev/icons?i=laravel,php,ts" alt="Laravel, PHP, TypeScript" />
-    </td>
-    <td align="center" width="50%">
-      <h3>Frontend</h3>
-      <img src="https://skillicons.dev/icons?i=nextjs,js,tailwind,bootstrap,jquery" alt="Next.js, JavaScript, Tailwind CSS, Bootstrap, jQuery" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>Database</h3>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" />
-    </td>
-    <td align="center">
-      <h3>Mobile</h3>
-      <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />
-    </td>
-  </tr>
-</table>
+### 🛠️ Tech Stack
 
-## 📊 Statistik GitHub
+**Backend**<br>
+<img src="https://skillicons.dev/icons?i=laravel,php,ts,nextjs" alt="Laravel, PHP, TypeScript, Next.js" />
+
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=react,js,tailwind,bootstrap,jquery" alt="React, JavaScript, Tailwind CSS, Bootstrap, jQuery" />
+
+**Database**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" />
+
+**Mobile**<br>
+<img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />
+
+<br>
+
+### 📊 Statistik GitHub
+
+<div align="center">
 
 <img src="./github-metrics.svg" alt="Kalender kontribusi dan bahasa" />
 
-## ⚡ Aktivitas Terbaru
+</div>
 
-<img src="./github-metrics-extra.svg" alt="Aktivitas terbaru dan achievements" />
+<br>
+
+### ⏱️ Waktu Ngoding
+
+<div align="center">
+
+<img src="./github-wakatime.svg" alt="Waktu ngoding dari WakaTime" />
 
 </div>
