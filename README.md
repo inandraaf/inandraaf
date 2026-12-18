@@ -42,10 +42,33 @@ Buat saya, aplikasi yang bagus itu yang bikin pekerjaan orang jadi lebih ringan:
 
 <br>
 
-### ⏱️ Waktu Ngoding
+### 🌇 Kota 3D
 
 <div align="center">
 
-<img src="./github-wakatime.svg" alt="Waktu ngoding dari WakaTime" />
+<img src="./github-skyline.svg" alt="GitHub Skyline" />
+
+</div>
+
+<br>
+
+### 🧊 Profil 3D
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="Profil 3D" />
+
+</div>
+
+<br>
+
+### 🐍 Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inandraaf/inandraaf/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/inandraaf/inandraaf/output/github-snake.svg" alt="Snake memakan kontribusi" />
+</picture>
 
 </div>
