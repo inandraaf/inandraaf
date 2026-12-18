@@ -35,9 +35,10 @@ Buat saya, aplikasi yang bagus itu yang bikin pekerjaan orang jadi lebih ringan:
 
 ## 📊 Statistik GitHub
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=inandraaf&theme=tokyonight" alt="Statistik GitHub" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=inandraaf&theme=tokyonight" alt="Bahasa per repositori" />
+<img src="./github-metrics.svg" alt="Kalender kontribusi dan bahasa" />
 
-<img src="https://streak-stats.demolab.com?user=inandraaf&theme=tokyonight&hide_border=true" alt="Streak GitHub" />
+## ⚡ Aktivitas Terbaru
+
+<img src="./github-metrics-extra.svg" alt="Aktivitas terbaru dan achievements" />
 
 </div>
