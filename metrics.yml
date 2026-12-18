@@ -2,7 +2,7 @@ name: Metrics
 
 on:
   schedule:
-    - cron: "0 17 * * *"
+    - cron: "0 17 * * *" # setiap hari pukul 00.00 WIB
   workflow_dispatch:
 
 jobs:
@@ -28,8 +28,26 @@ jobs:
           # Bahasa yang paling sering dipakai
           plugin_languages: yes
           plugin_languages_limit: 6
+          plugin_languages_ignored: jupyter notebook
 
-          # Kebiasaan ngoding
-          plugin_habits: yes
-          plugin_habits_charts: yes
-          plugin_habits_facts: no
+      - uses: lowlighter/metrics@latest
+        continue-on-error: true
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: inandraaf
+          filename: github-metrics-extra.svg
+          template: classic
+          base: ""
+          config_timezone: Asia/Jakarta
+          config_display: large
+
+          # Aktivitas publik terbaru
+          plugin_activity: yes
+          plugin_activity_limit: 5
+          plugin_activity_days: 14
+          plugin_activity_visibility: public
+
+          # Lencana pencapaian GitHub
+          plugin_achievements: yes
+          plugin_achievements_threshold: C
+          plugin_achievements_display: compact
