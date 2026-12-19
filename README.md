@@ -1,6 +1,6 @@
 <div align="center">
 
-# Inandra Asha Fardhana
+# Halo, saya Inandra 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=3178C6&center=true&vCenter=true&width=480&lines=Web+Developer;Laravel+%7C+TypeScript;Enterprise+Web+Applications" alt="Web Developer, Laravel, TypeScript, Enterprise Web Applications" />
 
